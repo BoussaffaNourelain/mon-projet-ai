@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Détection de Masque</title>
+</head>
+<body>
+    <h2>Télécharger une image pour détection</h2>
+    <form action="/" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Analyser</button>
+    </form>
+    <br>
+    <a href="{{ url_for('history') }}">Voir l'historique des détections</a>
+</body>
+</html>

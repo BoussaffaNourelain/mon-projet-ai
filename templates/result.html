@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Résultat Détection</title>
+</head>
+<body>
+    <h2>Résultat de la détection</h2>
+    <img src="{{ annotated_image }}" width="600"><br><br>
+
+    <h3>Statut des personnes détectées :</h3>
+    <ul>
+    {% for det in detections %}
+        <li>Status : {{ det.status }} | Box : {{ det.box }}</li>
+    {% endfor %}
+    </ul>
+
+    <a href="{{ url_for('index') }}">Retour</a>
+</body>
+</html>
